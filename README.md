@@ -1,5 +1,7 @@
 # mbinder.dock
 
+[Deutsch](README.de.md)
+
 ![Omarchy dock with the Visual Studio Code window list open](docs/overview.png)
 
 An Omarchy shell dock for floating workspaces. Each monitor shows the apps with windows on its active workspace. Minimized windows stay in the dock for the workspace they came from and return there when selected.
